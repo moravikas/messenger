@@ -18,9 +18,11 @@ const app = express();
 
 connectDB();
 
+const allowedOrigin = (process.env.CLIENT_URL || "https://messenger-cyan-one.vercel.app").replace(/\/$/, "");
+
 app.use(
   cors({
-    origin: "https://messenger-cyan-one.vercel.app/",
+    origin: allowedOrigin,
     credentials: true,
   })
 );
