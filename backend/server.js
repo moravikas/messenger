@@ -20,7 +20,7 @@ connectDB();
 
 app.use(
   cors({
-    origin: "https://chatapp-virid-eight.vercel.app/",
+    origin: "https://messenger-cyan-one.vercel.app/",
     credentials: true,
   })
 );
